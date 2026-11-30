@@ -4,7 +4,7 @@
 - Entries close: 2026-12-01T14:10:00Z (Senin 1 Des 21:10 WIB). Blind round 1: 2026-11-30T22:08:30Z (Senin 1 Des 05:08 WIB). Result due 2026-12-23.
 - Daily submit cap: max_per_day 5
 - Repo: https://github.com/rismzz/u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106 — PUBLIC, About terverifikasi (homepage https://make.fun/bounty/u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106, topic makefun)
-- Commit SHA final: b09755b (akan diperbarui setelah STATUS.md di-commit — lihat bawah)
+- Commit SHA final: c4b265bebceace4a1fcd23ac6add83e2de0cdd36 (commit yang memuat seluruh file entri; commit setelahnya hanya memperbarui baris SHA ini di STATUS.md — HEAD terbaru di remote adalah SHA final untuk submit)
 - `.makefun/owner.json` ditulis di entri: {"wallet":"GpjYmQrta6MUx3Xbg3WiBRnXzfUpcPWJV4SnXWGQuzux"}
 
 ## Final text (82 karakter, gate 1–240 OK)
